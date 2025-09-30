@@ -1,0 +1,105 @@
+/* src/components/CarForm.css */
+
+.car-form-container {
+
+  /* Ajouts pour centrer et élargir */
+  max-width: 900px;      /* largeur maximale */
+  width: 100%;           /* prend tout l’espace disponible jusqu’à max-width */
+  margin: 2rem auto;     /* centré horizontalement, marge verticale */
+}
+.car-form-container {
+  font-family: var(--font-primary);
+  padding: 2rem;
+  background: var(--bg-card);
+  border: 1px solid #676666
+}
+
+.car-form-header {
+  background: var(--accent);
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.car-form-header h2 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.car-form-body {
+    margin-left: 10%;
+  padding: 1.5rem;
+  width: 80%;
+  justify-content: center;
+}
+
+.car-form-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.car-form-group label {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.car-form-group input,
+.car-form-group select {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-medium);
+  background: var(--bg-light);
+  font-size: 1rem;
+}
+
+.car-form-group input{
+    border: 1px solid #b4b4b4
+}
+
+.car-form-group input:focus,
+.car-form-group select:focus {
+  outline: none;
+  border-color: #d55f04;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.car-form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+
+.car-form-actions .btn {
+    flex: 1;
+    width: 70%;
+
+}
+
+.car-form-submit {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  background: #d55f04;
+  color: #fff;
+  border: none;
+  border-radius: 0%;
+  cursor: pointer;
+}
+
+.car-form-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.car-form-footer {
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+

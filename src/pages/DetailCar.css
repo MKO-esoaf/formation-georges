@@ -1,0 +1,72 @@
+/* src/pages/DetailCar.css */
+
+.detail-car-container {
+  font-family: var(--font-primary);
+  padding: 2rem;
+  background: var(--bg-card);
+  border: 1px solid #676666;
+  max-width: 900px;
+  width: 100%;
+  margin: 2rem auto;
+}
+
+.detail-car-header {
+  background: var(--accent);
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.detail-car-header h2 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.detail-car-body {
+  padding: 1.5rem;
+}
+
+.detail-car-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.detail-value {
+  font-weight: 500;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.badge-success {
+  background-color: #28a745;
+  color: #fff;
+  padding: 0.5em 0.8em;
+}
+
+.badge-danger {
+  background-color: #dc3545;
+  color: #fff;
+  padding: 0.5em 0.8em;
+}
+
+.detail-car-actions {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.detail-car-actions .btn {
+  background-color: var(--warning);
+  border-color: var(--warning);
+  color: #fff;
+  padding: 0.75rem 2rem;
+  font-weight: var(--font-weight-medium);
+}

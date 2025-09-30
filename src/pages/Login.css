@@ -1,0 +1,237 @@
+/* Base container layout */
+.login-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+}
+
+/* Left form area */
+.login-form-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Header styling */
+.login-header {
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 30px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.login-form-wrapper h1 {
+  font-size: 36px;
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.login-form-wrapper p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Form styling */
+.login-form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #d55f04;
+  box-shadow: 0 0 0 3px rgba(106, 13, 173, 0.2);
+}
+
+.error-message {
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Form options (checkbox and forgot password) */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.remember-me-checkbox {
+  display: flex;
+  align-items: center;
+  color: #592701;
+}
+
+.forgot-password-link {
+  color: #d55f04;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.forgot-password-link:hover {
+  color: #d55f04;
+}
+
+/* Buttons */
+.sign-in-button {
+  width: 100%;
+  padding: 15px;
+  background-color: #d55f04;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sign-in-button:hover:not(:disabled) {
+  background-color: #612a00;
+}
+
+.sign-in-button:disabled {
+  background-color: #3c1a00;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+/* Divider between options */
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 30px 0;
+  width: 100%;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.divider span {
+  padding: 0 15px;
+  color: #888;
+}
+
+/* Google Sign-In button */
+.sign-in-google-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+/* Sign up prompt */
+.signup-prompt {
+  margin-top: 30px;
+  font-size: 16px;
+  color: #d55f04;
+}
+
+.signup-prompt a {
+  color: #d55f04;
+  text-decoration: none;
+}
+
+.signup-prompt a:hover {
+  color: #d55f04;
+}
+
+/* Right side illustration */
+.login-illustration {
+  flex: 1;
+  background-color: #d55f04;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-illustration lottie-player {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .login-form-wrapper,
+  .login-illustration {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .login-header,
+  .login-form,
+  .divider,
+  .sign-in-google-button {
+    max-width: 320px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .login-form-wrapper h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-form-wrapper {
+    padding: 15px;
+  }
+}
