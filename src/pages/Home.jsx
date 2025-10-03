@@ -3,6 +3,8 @@ import { fetchBrands, fetchModels, fetchCars, deleteCar } from '../services/carS
 import { useNavigate } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import './Home.css'; // Lien vers le fichier CSS
+import Avatar from '../components/Avatar';
+
 
 export default function Home() {
   const [cars, setCars] = useState([]);
@@ -77,6 +79,7 @@ export default function Home() {
       <div className="row mb-4 gx-3">
         {/* Left Sidebar: marques & modèles */}
         <div className="col-lg-3 mb-4">
+          <Avatar src="https://randomuser.me/api/portraits/men/1.jpg" name="Jean Dupont" />
           <div className="filters p-4 bg-light rounded shadow">
             <h2 className="filters-title">Filtres généraux</h2>
 

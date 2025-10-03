@@ -11,7 +11,9 @@ from rest_framework.permissions import AllowAny
 
 
 class BrandViewSet(viewsets.ModelViewSet):
-    queryset = Brand.objects.all()
+    
+    queryset = Brand.objects.all().filter
+
     serializer_class = BrandSerializer
     permission_classes = [permissions.IsAuthenticatedOrReadOnly]
 
